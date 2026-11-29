@@ -7,7 +7,7 @@ age-plugin-se - age plugin for Apple Secure Enclave
 
 # SYNOPSIS
 
-*age-plugin-se* *keygen* \[*--pq*\] \[*-o* _OUTPUT_\] \[*--access-control* _ACCESS_CONTROL_\] \[*--recipient-type* _RECIPIENT_TYPE_\]++
+*age-plugin-se* *keygen* \[*--pq*\] \[*-o* _OUTPUT_\] \[*--access-control* _ACCESS_CONTROL_\] \[*--accessibility* _ACCESSIBILITY_\] \[*--recipient-type* _RECIPIENT_TYPE_\]++
 *age-plugin-se* *recipients* \[*--pq*\] \[*-o* _OUTPUT_\] \[*-i* _INPUT_\] \[*--recipient-type* _RECIPIENT_TYPE_\]
 
 
@@ -47,6 +47,17 @@ output.
 	*any-biometry-and-passcode*, *any-biometry-or-passcode*,
 	*current-biometry*, *current-biometry-and-passcode*.  Default:
 	*any-biometry-or-passcode*.
+
+*--accessibility* _ACCESSIBILITY_
+
+	When the Secure Enclave allows the generated key to be used.
+
+	*after-first-unlock* keeps the key usable while the screen is locked (e.g.
+	for unattended agents), as long as the device has been unlocked once since
+	boot.
+
+	Supported values: *when-unlocked*, *after-first-unlock*. Default:
+	*when-unlocked*.
 
 *--pq*
 
